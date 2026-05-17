@@ -2,6 +2,8 @@
 
 **Companion source code for [PE TechCast Episode 5B — *Hallucination, Part 2: The Dial*](https://github.com/jmilbery/pe-techcast-temperature).** A live, on-camera Python demo that shows how Claude's responses change as you turn the `temperature` knob — and where modern frontier models still hallucinate when you push them into specific domains.
 
+![Sample run output — math grid showing 12 cells of "408" across four temperature columns, a Welsh-kings panel with the fabricated "Battle of Cadeitian" highlighted in red, and the determinism histogram showing 9× 23 and 1× 27 at temperature 0](./assets/demo-screenshot.svg)
+
 If you're a PE operator, founder, CTO, or just AI-curious — clone this repo, paste in your Anthropic API key, run the demo, and watch the failure mode happen in real time. Total cost: under a dime per run.
 
 > **What is PE TechCast?** A short-form podcast for private equity operators on the technology actually running their portfolio companies. Hosted by [Jim Milbery](https://www.linkedin.com/in/milbery/) of ParkerGale Capital. This episode is the technical follow-up to *Hallucination, Part 1*, which asked the question every PE firm should be asking: *what's your portco's AI hallucination rate, and how do they measure it?*
@@ -127,6 +129,8 @@ When reading the saved transcript for show notes, look for:
 - `demo_rich.py` — **the on-camera version** with rich-formatted output (tables, panels, histogram, fabrication highlighting)
 - `demo.py` — plain-stdout fallback (identical logic, simpler output)
 - `script.md` — the run-of-show used on-camera (cold open, stage directions, what to say while the demo runs)
+- `make_screenshot.py` — regenerates `assets/demo-screenshot.svg` (the image at the top of this README) from hardcoded sample data. Run `python3 make_screenshot.py` after editing the demo if the screenshot needs to be refreshed
+- `assets/demo-screenshot.svg` — committed sample render, embedded above
 - `requirements.txt` — `anthropic`, `python-dotenv`, `rich`
 - `.env.example` — copy to `.env`, paste your API key
 - `.gitignore` — keeps `.env` and `.venv` out of git
