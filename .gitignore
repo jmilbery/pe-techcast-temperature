@@ -1,0 +1,14 @@
+# Secrets — never commit
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Timestamped demo outputs — keep transcripts/sample-output.md, ignore the rest
+transcripts/transcript-*.md
